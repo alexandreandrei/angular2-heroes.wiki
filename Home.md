@@ -12,3 +12,18 @@
 
 Ressources :
 * [[Angular 2 Template Syntax Demystified - Part 1|http://blog.thoughtram.io/angular/2015/08/11/angular-2-template-syntax-demystified-part-1.html]]
+
+#### Environnement de travail
+
+##### Modifier la taille de la police de l'UI Atom
+
+Créer un fichier `~/.atom/styles.less` avec le contenu suivant :
+
+```
+@font-size: 18px;
+html, body, .tree-view, .tab-bar .tab {
+  font-size: @font-size;
+}
+```
+Référence :
+* [[Anyway to change UI/tab/tree view font size ?|https://github.com/atom/atom/issues/2530]]
