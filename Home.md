@@ -1,4 +1,4 @@
-#### Observations sur la syntaxe
+## Observations sur la syntaxe
 
 ```
 <li *ngFor="let hero of heroes"
@@ -13,9 +13,9 @@
 Ressources :
 * [[Angular 2 Template Syntax Demystified - Part 1|http://blog.thoughtram.io/angular/2015/08/11/angular-2-template-syntax-demystified-part-1.html]]
 
-#### Environnement de travail
+## Environnement de travail
 
-##### Modifier la taille de la police de l'UI Atom
+#### Modifier la taille de la police de l'UI Atom
 
 Créer un fichier `~/.atom/styles.less` avec le contenu suivant :
 
