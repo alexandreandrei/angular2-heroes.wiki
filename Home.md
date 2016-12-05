@@ -24,6 +24,16 @@ Ressources :
 
 Créer un fichier `~/.atom/styles.less` avec le contenu suivant :
 
+#### Cacher les fichiers ".gitignore"
+
+Les fichiers ".gitignore" sont grisés par défaut. Pour les ignorer :
+
+- Edit > Preferences
+- Packages, rechercher "Tree View", sélectionner les "Settings" du package
+- Cocher "Hide Ignored Names"
+
+Source : [[https://discuss.atom.io/t/ignored-names-still-show-in-tree-view/219]]
+
 ```
 @font-size: 18px;
 html, body, .tree-view, .tab-bar .tab {
