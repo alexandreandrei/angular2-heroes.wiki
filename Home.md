@@ -15,6 +15,11 @@ Ressources :
 
 ## Environnement de travail
 
+#### Installation outils
+
+* atom (atom.io)
+* git tig vim
+
 #### Modifier la taille de la police de l'UI Atom
 
 Créer un fichier `~/.atom/styles.less` avec le contenu suivant :
@@ -27,3 +32,7 @@ html, body, .tree-view, .tab-bar .tab {
 ```
 Référence :
 * [[Anyway to change UI/tab/tree view font size ?|https://github.com/atom/atom/issues/2530]]
+
+## Problèmes rencontrés
+
+* [[Typescript, confusing “duplicate identifier” error message|http://stackoverflow.com/questions/31322525/typescript-confusing-duplicate-identifier-error-message]] : plusieurs messages de "duplicate identifier" lors de la compilation tsc
